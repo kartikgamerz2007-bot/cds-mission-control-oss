@@ -1,0 +1,14 @@
+{
+  "name": "cds-mission-control-oss",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/app.mjs && node --check src/engine.mjs && node --check sw.js && node --test",
+    "dev": "python3 -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

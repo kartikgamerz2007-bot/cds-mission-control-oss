@@ -1,0 +1,3 @@
+# Mission Engine
+
+Dependency-free pure ES modules. `score` supports configurable correct marks and wrong-answer penalty fraction; skipped questions earn zero. `mastery` aggregates actual attempts and uses a Beta(2,2) prior for sparse data. `plan` ranks topic weakness (65%), due reviews (25%) and manually configured importance (10%) and allocates 15–45 minute blocks without exceeding the budget. `review` uses a transparent fixed interval ladder, not FSRS. These heuristics are not clinically validated or predictions of exam success. A future FSRS adapter must preserve data compatibility. Dates use calendar strings and UTC arithmetic to avoid daylight-saving drift.
